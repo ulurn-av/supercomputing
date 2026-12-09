@@ -1,0 +1,287 @@
+OpenMP Lab 0 — experimental log (local runs)
+macOS-26.6.2-arm64-arm-64bit-Mach-O
+
+$ sw_vers
+ProductName:		macOS
+ProductVersion:		26.6.2
+BuildVersion:		25G83
+exit=0; wall_s=0.0149
+
+$ sysctl hw.physicalcpu hw.logicalcpu machdep.cpu.brand_string
+hw.physicalcpu: 11
+hw.logicalcpu: 11
+machdep.cpu.brand_string: Apple M3 Pro
+exit=0; wall_s=0.0061
+
+$ clang++ --version
+Apple clang version 21.0.0 (clang-2100.3.34.2)
+Target: arm64-apple-darwin25.6.0
+Thread model: posix
+InstalledDir: /Library/Developer/CommandLineTools/usr/bin
+exit=0; wall_s=0.0249
+
+$ brew list --versions libomp
+libomp 23.1.7
+exit=0; wall_s=0.0200
+
+$ ./lab0 0
+_OPENMP=202011 processors=11 default_max_threads=11 thread_limit=2147483647
+Actual default team=11
+exit=0; wall_s=0.0078
+
+$ OMP_NUM_THREADS=4 ./lab0 1
+Initial id=1234
+Hello from thread 1, team=4
+Hello from thread 2, team=4
+Hello from thread 3, team=4
+Hello from thread 0, team=4
+Original id=1234
+exit=0; wall_s=0.0066
+
+$ OMP_NUM_THREADS=4 ./lab0 2
+thread=3 partial=2175
+thread=2 partial=1550
+thread=0 partial=300
+thread=1 partial=925
+Final sum=4950 expected=4950
+exit=0; wall_s=0.0054
+
+$ OMP_NUM_THREADS=4 ./lab0 3
+Explicit team=2
+Default team=4
+Pi estimate=3.14234
+exit=0; wall_s=0.0078
+
+$ OMP_NUM_THREADS=4 ./lab0 4
+Ordered thread 0/8
+Ordered thread 1/8
+Ordered thread 2/8
+Ordered thread 3/8
+Ordered thread 4/8
+Ordered thread 5/8
+Ordered thread 6/8
+Ordered thread 7/8
+exit=0; wall_s=0.0066
+
+$ OMP_NUM_THREADS=4 ./lab0 5
+thread=2 partial=1550
+thread=0 partial=300
+thread=3 partial=2175
+thread=1 partial=925
+Separate parallel/for sum=4950
+Combined parallel for sum=4950
+exit=0; wall_s=0.0058
+
+$ OMP_NUM_THREADS=4 ./lab0 6
+section A: thread=0 count=1
+section B: thread=1 count=1
+Original count=0
+exit=0; wall_s=0.0044
+
+$ OMP_NUM_THREADS=4 ./lab0 7
+Task sum=499500 expected=499500
+exit=0; wall_s=0.0049
+
+$ OMP_NUM_THREADS=4 ./lab0 8
+Task read var=321
+Task read var=321
+Task read var=321
+Task read var=321
+exit=0; wall_s=0.0041
+
+$ OMP_NUM_THREADS=4 ./lab0 8
+Task read var=321
+Task read var=321
+Task read var=321
+Task read var=321
+exit=0; wall_s=0.0048
+
+$ OMP_NUM_THREADS=4 ./lab0 8
+Task read var=321
+Task read var=321
+Task read var=321
+Task read var=321
+exit=0; wall_s=0.0045
+
+$ OMP_NUM_THREADS=4 ./lab0 9
+Outer critical
+Outer critical
+Task 2
+Task 2
+Outer critical
+Task 2
+Outer critical
+Task 1 entered critical
+Task 1 entered critical
+Task 1 entered critical
+Task 1 entered critical
+Task 2
+Completed (deadlock did not manifest in this run)
+exit=0; wall_s=0.0051
+
+$ OMP_NUM_THREADS=4 ./lab0 9
+Outer critical
+Outer critical
+Task 2
+Task 2
+Outer critical
+Task 1 entered critical
+Task 2
+Outer critical
+Task 1 entered critical
+Task 1 entered critical
+Task 1 entered critical
+Task 2
+Completed (deadlock did not manifest in this run)
+exit=0; wall_s=0.0043
+
+$ OMP_NUM_THREADS=4 ./lab0 9
+Outer critical
+Outer critical
+Task 2
+Task 2
+Outer critical
+Task 2
+Outer critical
+Task 1 entered critical
+Task 2
+Task 1 entered critical
+Task 1 entered critical
+Task 1 entered critical
+Completed (deadlock did not manifest in this run)
+exit=0; wall_s=0.0045
+
+$ OMP_NUM_THREADS=4 ./lab0 10
+SIMD sum=6320 expected=6320
+exit=0; wall_s=0.0046
+
+$ OMP_NUM_THREADS=4 ./lab0 11
+0 99 expected=99
+1 98 expected=98
+2 97 expected=97
+3 96 expected=96
+4 95 expected=95
+5 94 expected=94
+6 93 expected=93
+7 92 expected=92
+8 91 expected=91
+9 90 expected=90
+10 89 expected=89
+11 88 expected=88
+12 87 expected=87
+13 86 expected=86
+14 85 expected=85
+15 84 expected=84
+16 83 expected=83
+17 82 expected=82
+18 81 expected=81
+19 80 expected=80
+20 79 expected=79
+21 78 expected=78
+22 77 expected=77
+23 76 expected=76
+24 75 expected=75
+25 74 expected=74
+26 73 expected=73
+27 72 expected=72
+28 71 expected=71
+29 70 expected=70
+30 69 expected=69
+31 68 expected=68
+exit=0; wall_s=0.0045
+
+$ OMP_NUM_THREADS=4 ./lab0 12
+Sum=937487500 expected=4999950000
+exit=0; wall_s=0.0046
+
+$ OMP_NUM_THREADS=4 ./lab0 12
+Sum=2499975000 expected=4999950000
+exit=0; wall_s=0.0045
+
+$ OMP_NUM_THREADS=4 ./lab0 12
+Sum=2187487500 expected=4999950000
+exit=0; wall_s=0.0051
+
+$ OMP_NUM_THREADS=4 ./lab0 13
+
+TIMEOUT after 3s; possible deadlock (not proof by itself)
+
+$ OMP_NUM_THREADS=4 ./lab0 13
+Put 0
+TIMEOUT after 3s; possible deadlock (not proof by itself)
+
+$ OMP_NUM_THREADS=4 ./lab0 13
+Put 0
+TIMEOUT after 3s; possible deadlock (not proof by itself)
+
+$ OMP_NUM_THREADS=4 ./lab0 13 fixed
+Put 0
+Get 0
+Put 20
+Get 20
+Put 40
+Get 40
+Put 60
+Get 60
+Put 80
+Get 80
+Completed
+exit=0; wall_s=0.0051
+
+$ OMP_NUM_THREADS=4 ./lab0 14
+Sum=4999950000 expected=4999950000
+exit=0; wall_s=0.0158
+
+$ OMP_NUM_THREADS=8 ./lab0 15 512 300
+N=512 threads=8 iterations=300 norm=0.0009984796163 max_error=0.7954247157 converged=no init_s=0.0009920597076 solve_s=0.1374020576 total_s=0.1383941174
+exit=0; wall_s=0.1438
+
+$ OMP_NUM_THREADS=8 ./lab0 15 512 300
+N=512 threads=8 iterations=300 norm=0.0009984796163 max_error=0.7954247157 converged=no init_s=0.0009779930115 solve_s=0.1406779289 total_s=0.1416559219
+exit=0; wall_s=0.1470
+
+$ OMP_NUM_THREADS=8 ./lab0 15 512 300
+N=512 threads=8 iterations=300 norm=0.0009984796163 max_error=0.7954247157 converged=no init_s=0.0009799003601 solve_s=0.139136076 total_s=0.1401159763
+exit=0; wall_s=0.1457
+
+$ OMP_NUM_THREADS=8 ./lab0 16 512 300
+N=512 threads=8 iterations=300 norm=0.0009984796163 max_error=0.7954247157 converged=no init_s=0.0009701251984 solve_s=0.04118990898 total_s=0.04216003418
+exit=0; wall_s=0.0479
+
+$ OMP_NUM_THREADS=8 ./lab0 16 512 300
+N=512 threads=8 iterations=300 norm=0.0009984796163 max_error=0.7954247157 converged=no init_s=0.00101184845 solve_s=0.03991293907 total_s=0.04092478752
+exit=0; wall_s=0.0468
+
+$ OMP_NUM_THREADS=8 ./lab0 16 512 300
+N=512 threads=8 iterations=300 norm=0.0009984796163 max_error=0.7954247157 converged=no init_s=0.001096963882 solve_s=0.04013109207 total_s=0.04122805595
+exit=0; wall_s=0.0468
+
+$ OMP_NUM_THREADS=8 ./lab0 17 512 300
+N=512 threads=8 iterations=300 norm=0.0009984796163 max_error=0.7954247157 converged=no init_s=0.0003509521484 solve_s=0.03805804253 total_s=0.03840899467
+exit=0; wall_s=0.0442
+
+$ OMP_NUM_THREADS=8 ./lab0 17 512 300
+N=512 threads=8 iterations=300 norm=0.0009984796163 max_error=0.7954247157 converged=no init_s=0.000351190567 solve_s=0.03863382339 total_s=0.03898501396
+exit=0; wall_s=0.0444
+
+$ OMP_NUM_THREADS=8 ./lab0 17 512 300
+N=512 threads=8 iterations=300 norm=0.0009984796163 max_error=0.7954247157 converged=no init_s=0.0004060268402 solve_s=0.03841090202 total_s=0.03881692886
+exit=0; wall_s=0.0445
+
+$ OMP_NUM_THREADS=8 ./lab0 18 512 300
+N=512 threads=8 iterations=300 norm=0.0009984796163 max_error=0.7954247157 converged=no init_s=0.0003719329834 solve_s=0.03413295746 total_s=0.03450489044
+exit=0; wall_s=0.0401
+
+$ OMP_NUM_THREADS=8 ./lab0 18 512 300
+N=512 threads=8 iterations=300 norm=0.0009984796163 max_error=0.7954247157 converged=no init_s=0.0003719329834 solve_s=0.03333115578 total_s=0.03370308876
+exit=0; wall_s=0.0393
+
+$ OMP_NUM_THREADS=8 ./lab0 18 512 300
+N=512 threads=8 iterations=300 norm=0.0009984796163 max_error=0.7954247157 converged=no init_s=0.000342130661 solve_s=0.03402304649 total_s=0.03436517715
+exit=0; wall_s=0.0398
+
+$ OMP_NUM_THREADS=4 ./lab0 19
+Result=14850 expected=14850
+exit=0; wall_s=0.0045
+
+Finished. Intentional race/deadlock examples are not correctness tests.

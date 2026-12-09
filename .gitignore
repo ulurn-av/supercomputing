@@ -1,0 +1,8 @@
+.DS_Store
+build/
+__pycache__/
+*.o
+*.a
+lab0
+heavy-seq
+heavy-omp
