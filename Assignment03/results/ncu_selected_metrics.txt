@@ -1,0 +1,44 @@
+
+naive, N=4096
+gpu__time_duration.sum                                                                                  ns          226,714,976
+dram__bytes_read.sum                                                                                  byte       13,067,900,064
+dram__bytes_write.sum                                                                                 byte           85,658,816
+sm__throughput.avg.pct_of_peak_sustained_elapsed                                                         %                81.45
+gpu__compute_memory_throughput.avg.pct_of_peak_sustained_elapsed                                         %                81.45
+gpu__dram_throughput.avg.pct_of_peak_sustained_elapsed                                                   %                18.15
+sm__warps_active.avg.pct_of_peak_sustained_active                                                        %                99.43
+launch__registers_per_thread                                                               register/thread                   52
+launch__shared_mem_per_block_static                                                             byte/block                    0
+
+tiled, N=4096
+gpu__time_duration.sum                                                                                  ns          153,363,040
+dram__bytes_read.sum                                                                                  byte       13,104,435,360
+dram__bytes_write.sum                                                                                 byte           85,294,752
+sm__throughput.avg.pct_of_peak_sustained_elapsed                                                         %                73.95
+gpu__compute_memory_throughput.avg.pct_of_peak_sustained_elapsed                                         %                73.95
+gpu__dram_throughput.avg.pct_of_peak_sustained_elapsed                                                   %                27.06
+sm__warps_active.avg.pct_of_peak_sustained_active                                                        %                99.98
+launch__registers_per_thread                                                               register/thread                   41
+launch__shared_mem_per_block_static                                                             byte/block                8,192
+
+cublas, N=4096
+gpu__time_duration.sum                                                                                  ns           19,036,768
+dram__bytes_read.sum                                                                                  byte        2,829,788,256
+dram__bytes_write.sum                                                                                 byte           83,604,704
+sm__throughput.avg.pct_of_peak_sustained_elapsed                                                         %                96.84
+gpu__compute_memory_throughput.avg.pct_of_peak_sustained_elapsed                                         %                48.41
+gpu__dram_throughput.avg.pct_of_peak_sustained_elapsed                                                   %                48.41
+sm__warps_active.avg.pct_of_peak_sustained_active                                                        %                48.95
+launch__registers_per_thread                                                               register/thread                  122
+launch__shared_mem_per_block_static                                                             byte/block               12,544
+
+cublas, N=8192
+gpu__time_duration.sum                                                                                  ns          365,201,664
+dram__bytes_read.sum                                                                                  byte       40,891,427,456
+dram__bytes_write.sum                                                                                 byte          335,332,864
+sm__throughput.avg.pct_of_peak_sustained_elapsed                                                         %                97.92
+gpu__compute_memory_throughput.avg.pct_of_peak_sustained_elapsed                                         %                42.98
+gpu__dram_throughput.avg.pct_of_peak_sustained_elapsed                                                   %                34.48
+sm__warps_active.avg.pct_of_peak_sustained_active                                                        %                49.79
+launch__registers_per_thread                                                               register/thread                  122
+launch__shared_mem_per_block_static                                                             byte/block               12,544

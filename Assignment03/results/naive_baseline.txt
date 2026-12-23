@@ -1,0 +1,32 @@
+Kernel median: 0.027776 ms
+GFLOPS: 151.005
+A: 128 x 128
+B: 128 x 128
+Grid: 8 x 8
+C[0]: 0.0715945
+Max error: 3.8147e-06
+Verification: PASSED
+Kernel median: 0.072064 ms
+GFLOPS: 465.62
+A: 256 x 256
+B: 256 x 256
+Grid: 16 x 16
+C[0]: 6.305
+Max error: 5.72205e-06
+Verification: PASSED
+Kernel median: 0.499328 ms
+GFLOPS: 537.593
+A: 512 x 512
+B: 512 x 512
+Grid: 32 x 32
+C[0]: 4.96631
+Max error: 9.53674e-06
+Verification: PASSED
+Kernel median: 3.95734 ms
+GFLOPS: 542.658
+A: 1024 x 1024
+B: 1024 x 1024
+Grid: 64 x 64
+C[0]: -13.4568
+Max error: 1.90735e-05
+Verification: PASSED

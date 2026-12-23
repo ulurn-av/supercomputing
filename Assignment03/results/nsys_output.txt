@@ -1,0 +1,675 @@
+
+========================================================================
+nsys profile --trace=cuda --sample=none --cpuctxsw=none --stats=true --force-overwrite=true -o nsys_naive_4096 ./matmul_large 4096 naive 1
+GPU: Tesla T4, CC 7.5
+N,method,block,repeat,alloc_ms,h2d_ms,kernel_ms,kernel_host_ms,d2h_ms,free_ms,e2e_ms,full_ms,gflops,max_error,checked_elements,verified
+N=4096, three matrices: 192 MiB per host/device
+4096,naive,32,1,1.187778,29.27734,216.163803,216.19119,14.495087,3.415768,259.963617,264.567163,635.809287,0.000112588961,320,1
+Collecting data...
+Generating '/tmp/nsys-report-0ae2.qdstrm'
+
+[1/6] [0%                          ] nsys_naive_4096.nsys-rep
+[1/6] [0%                          ] nsys_naive_4096.nsys-rep
+[1/6] [=====================87%    ] nsys_naive_4096.nsys-rep
+[1/6] [=====================88%    ] nsys_naive_4096.nsys-rep
+[1/6] [======================90%   ] nsys_naive_4096.nsys-rep
+[1/6] [======================92%   ] nsys_naive_4096.nsys-rep
+[1/6] [=======================95%  ] nsys_naive_4096.nsys-rep
+[1/6] [=======================96%  ] nsys_naive_4096.nsys-rep
+[1/6] [========================100%] nsys_naive_4096.nsys-rep
+[1/6] [========================100%] nsys_naive_4096.nsys-rep
+
+[2/6] [0%                          ] nsys_naive_4096.sqlite
+[2/6] [1%                          ] nsys_naive_4096.sqlite
+[2/6] [2%                          ] nsys_naive_4096.sqlite
+[2/6] [3%                          ] nsys_naive_4096.sqlite
+[2/6] [4%                          ] nsys_naive_4096.sqlite
+[2/6] [5%                          ] nsys_naive_4096.sqlite
+[2/6] [6%                          ] nsys_naive_4096.sqlite
+[2/6] [7%                          ] nsys_naive_4096.sqlite
+[2/6] [8%                          ] nsys_naive_4096.sqlite
+[2/6] [9%                          ] nsys_naive_4096.sqlite
+[2/6] [10%                         ] nsys_naive_4096.sqlite
+[2/6] [11%                         ] nsys_naive_4096.sqlite
+[2/6] [12%                         ] nsys_naive_4096.sqlite
+[2/6] [13%                         ] nsys_naive_4096.sqlite
+[2/6] [14%                         ] nsys_naive_4096.sqlite
+[2/6] [=15%                        ] nsys_naive_4096.sqlite
+[2/6] [=16%                        ] nsys_naive_4096.sqlite
+[2/6] [=17%                        ] nsys_naive_4096.sqlite
+[2/6] [==18%                       ] nsys_naive_4096.sqlite
+[2/6] [==19%                       ] nsys_naive_4096.sqlite
+[2/6] [==20%                       ] nsys_naive_4096.sqlite
+[2/6] [==21%                       ] nsys_naive_4096.sqlite
+[2/6] [===22%                      ] nsys_naive_4096.sqlite
+[2/6] [===23%                      ] nsys_naive_4096.sqlite
+[2/6] [===24%                      ] nsys_naive_4096.sqlite
+[2/6] [====25%                     ] nsys_naive_4096.sqlite
+[2/6] [====26%                     ] nsys_naive_4096.sqlite
+[2/6] [====27%                     ] nsys_naive_4096.sqlite
+[2/6] [====28%                     ] nsys_naive_4096.sqlite
+[2/6] [=====29%                    ] nsys_naive_4096.sqlite
+[2/6] [=====30%                    ] nsys_naive_4096.sqlite
+[2/6] [=====31%                    ] nsys_naive_4096.sqlite
+[2/6] [=====32%                    ] nsys_naive_4096.sqlite
+[2/6] [======33%                   ] nsys_naive_4096.sqlite
+[2/6] [======34%                   ] nsys_naive_4096.sqlite
+[2/6] [======35%                   ] nsys_naive_4096.sqlite
+[2/6] [=======36%                  ] nsys_naive_4096.sqlite
+[2/6] [=======37%                  ] nsys_naive_4096.sqlite
+[2/6] [=======38%                  ] nsys_naive_4096.sqlite
+[2/6] [=======39%                  ] nsys_naive_4096.sqlite
+[2/6] [========40%                 ] nsys_naive_4096.sqlite
+[2/6] [========41%                 ] nsys_naive_4096.sqlite
+[2/6] [========42%                 ] nsys_naive_4096.sqlite
+[2/6] [=========43%                ] nsys_naive_4096.sqlite
+[2/6] [=========44%                ] nsys_naive_4096.sqlite
+[2/6] [=========45%                ] nsys_naive_4096.sqlite
+[2/6] [=========46%                ] nsys_naive_4096.sqlite
+[2/6] [==========47%               ] nsys_naive_4096.sqlite
+[2/6] [==========48%               ] nsys_naive_4096.sqlite
+[2/6] [==========49%               ] nsys_naive_4096.sqlite
+[2/6] [===========50%              ] nsys_naive_4096.sqlite
+[2/6] [===========51%              ] nsys_naive_4096.sqlite
+[2/6] [===========52%              ] nsys_naive_4096.sqlite
+[2/6] [===========53%              ] nsys_naive_4096.sqlite
+[2/6] [============54%             ] nsys_naive_4096.sqlite
+[2/6] [============55%             ] nsys_naive_4096.sqlite
+[2/6] [============56%             ] nsys_naive_4096.sqlite
+[2/6] [============57%             ] nsys_naive_4096.sqlite
+[2/6] [=============58%            ] nsys_naive_4096.sqlite
+[2/6] [=============59%            ] nsys_naive_4096.sqlite
+[2/6] [=============60%            ] nsys_naive_4096.sqlite
+[2/6] [==============61%           ] nsys_naive_4096.sqlite
+[2/6] [==============62%           ] nsys_naive_4096.sqlite
+[2/6] [==============63%           ] nsys_naive_4096.sqlite
+[2/6] [==============64%           ] nsys_naive_4096.sqlite
+[2/6] [===============65%          ] nsys_naive_4096.sqlite
+[2/6] [===============66%          ] nsys_naive_4096.sqlite
+[2/6] [===============67%          ] nsys_naive_4096.sqlite
+[2/6] [================68%         ] nsys_naive_4096.sqlite
+[2/6] [================69%         ] nsys_naive_4096.sqlite
+[2/6] [================70%         ] nsys_naive_4096.sqlite
+[2/6] [================71%         ] nsys_naive_4096.sqlite
+[2/6] [=================72%        ] nsys_naive_4096.sqlite
+[2/6] [=================73%        ] nsys_naive_4096.sqlite
+[2/6] [=================74%        ] nsys_naive_4096.sqlite
+[2/6] [==================75%       ] nsys_naive_4096.sqlite
+[2/6] [==================76%       ] nsys_naive_4096.sqlite
+[2/6] [==================77%       ] nsys_naive_4096.sqlite
+[2/6] [==================78%       ] nsys_naive_4096.sqlite
+[2/6] [===================79%      ] nsys_naive_4096.sqlite
+[2/6] [===================80%      ] nsys_naive_4096.sqlite
+[2/6] [===================81%      ] nsys_naive_4096.sqlite
+[2/6] [===================82%      ] nsys_naive_4096.sqlite
+[2/6] [====================83%     ] nsys_naive_4096.sqlite
+[2/6] [====================84%     ] nsys_naive_4096.sqlite
+[2/6] [====================85%     ] nsys_naive_4096.sqlite
+[2/6] [=====================86%    ] nsys_naive_4096.sqlite
+[2/6] [=====================87%    ] nsys_naive_4096.sqlite
+[2/6] [=====================88%    ] nsys_naive_4096.sqlite
+[2/6] [=====================89%    ] nsys_naive_4096.sqlite
+[2/6] [======================90%   ] nsys_naive_4096.sqlite
+[2/6] [======================91%   ] nsys_naive_4096.sqlite
+[2/6] [======================92%   ] nsys_naive_4096.sqlite
+[2/6] [=======================93%  ] nsys_naive_4096.sqlite
+[2/6] [=======================94%  ] nsys_naive_4096.sqlite
+[2/6] [=======================95%  ] nsys_naive_4096.sqlite
+[2/6] [=======================96%  ] nsys_naive_4096.sqlite
+[2/6] [========================97% ] nsys_naive_4096.sqlite
+[2/6] [========================98% ] nsys_naive_4096.sqlite
+[2/6] [========================99% ] nsys_naive_4096.sqlite
+[2/6] [========================100%] nsys_naive_4096.sqlite
+[2/6] [========================100%] nsys_naive_4096.sqlite
+[3/6] Executing 'cuda_api_sum' stats report
+
+ Time (%)  Total Time (ns)  Num Calls    Avg (ns)       Med (ns)      Min (ns)     Max (ns)    StdDev (ns)                    Name                  
+ --------  ---------------  ---------  -------------  -------------  -----------  -----------  ------------  ---------------------------------------
+     83.0      485,885,880          2  242,942,940.0  242,942,940.0  216,141,276  269,744,604  37,903,276.7  cudaEventSynchronize                   
+     14.9       87,351,547          6   14,558,591.2   14,563,968.0   14,265,615   14,850,138     234,547.2  cudaMemcpy                             
+      1.2        7,189,102         10      718,910.2      223,484.0       10,121    2,146,864     851,944.8  cudaFree                               
+      0.4        2,546,504          9      282,944.9       99,338.0        4,460      987,663     361,514.4  cudaMalloc                             
+      0.2        1,042,141        880        1,184.3          181.0          107      848,695      28,602.3  cuGetProcAddress_v2                    
+      0.2          894,033          4      223,508.3        7,364.0        3,150      876,155     435,106.7  cudaEventRecord                        
+      0.0          227,155          8       28,394.4        7,571.5        1,466       84,019      35,841.5  cudaDeviceSynchronize                  
+      0.0          127,657          2       63,828.5       63,828.5       26,082      101,575      53,381.6  cudaLaunchKernel                       
+      0.0           69,815          1       69,815.0       69,815.0       69,815       69,815           0.0  cuLibraryLoadData                      
+      0.0           19,808         18        1,100.4          438.5          420       11,148       2,512.7  cudaEventCreateWithFlags               
+      0.0           19,668          1       19,668.0       19,668.0       19,668       19,668           0.0  cudaMemGetInfo                         
+      0.0           18,199         20          910.0          521.5          321        5,443       1,153.3  cudaEventDestroy                       
+      0.0            8,761          4        2,190.3        2,247.5        1,730        2,536         372.0  cuInit                                 
+      0.0            7,903          2        3,951.5        3,951.5        2,142        5,761       2,559.0  cudaEventCreate                        
+      0.0            2,731          3          910.3          528.0          507        1,696         680.5  cudaGetDriverEntryPointByVersion_v12050
+      0.0            1,313          3          437.7          320.0          266          727         252.0  cuModuleGetLoadingMode                 
+      0.0            1,015          2          507.5          507.5          341          674         235.5  cuKernelGetName                        
+      0.0              702          1          702.0          702.0          702          702           0.0  cudaGetDeviceProperties_v12000         
+      0.0              352          1          352.0          352.0          352          352           0.0  cuLibraryGetKernel                     
+
+[4/6] Executing 'cuda_gpu_kern_sum' stats report
+
+ Time (%)  Total Time (ns)  Instances    Avg (ns)       Med (ns)      Min (ns)     Max (ns)    StdDev (ns)                              Name                            
+ --------  ---------------  ---------  -------------  -------------  -----------  -----------  ------------  -----------------------------------------------------------
+    100.0      485,859,056          2  242,929,528.0  242,929,528.0  216,128,902  269,730,154  37,901,808.8  matrixMult(const float *, const float *, float *, int, int)
+
+[5/6] Executing 'cuda_gpu_mem_time_sum' stats report
+
+ Time (%)  Total Time (ns)  Count    Avg (ns)      Med (ns)     Min (ns)    Max (ns)   StdDev (ns)           Operation          
+ --------  ---------------  -----  ------------  ------------  ----------  ----------  -----------  ----------------------------
+     67.2       57,172,564      4  14,293,141.0  14,270,909.5  14,120,605  14,510,140    198,693.6  [CUDA memcpy Host-to-Device]
+     32.8       27,961,085      2  13,980,542.5  13,980,542.5  13,866,207  14,094,878    161,694.8  [CUDA memcpy Device-to-Host]
+
+[6/6] Executing 'cuda_gpu_mem_size_sum' stats report
+
+ Total (MB)  Count  Avg (MB)  Med (MB)  Min (MB)  Max (MB)  StdDev (MB)           Operation          
+ ----------  -----  --------  --------  --------  --------  -----------  ----------------------------
+    268.435      4    67.109    67.109    67.109    67.109        0.000  [CUDA memcpy Host-to-Device]
+    134.218      2    67.109    67.109    67.109    67.109        0.000  [CUDA memcpy Device-to-Host]
+
+Generated:
+	/content/nsys_naive_4096.nsys-rep
+	/content/nsys_naive_4096.sqlite
+
+
+========================================================================
+nsys profile --trace=cuda --sample=none --cpuctxsw=none --stats=true --force-overwrite=true -o nsys_tiled_4096 ./matmul_large 4096 tiled 1
+GPU: Tesla T4, CC 7.5
+N,method,block,repeat,alloc_ms,h2d_ms,kernel_ms,kernel_host_ms,d2h_ms,free_ms,e2e_ms,full_ms,gflops,max_error,checked_elements,verified
+N=4096, three matrices: 192 MiB per host/device
+4096,tiled,32,1,1.271278,35.008076,144.031708,144.077379,14.959107,4.163854,194.044562,199.479694,954.227063,0.000112588961,320,1
+Collecting data...
+Generating '/tmp/nsys-report-7cd8.qdstrm'
+
+[1/6] [0%                          ] nsys_tiled_4096.nsys-rep
+[1/6] [0%                          ] nsys_tiled_4096.nsys-rep
+[1/6] [5%                          ] nsys_tiled_4096.nsys-rep
+[1/6] [8%                          ] nsys_tiled_4096.nsys-rep
+[1/6] [9%                          ] nsys_tiled_4096.nsys-rep
+[1/6] [=======================96%  ] nsys_tiled_4096.nsys-rep
+[1/6] [========================100%] nsys_tiled_4096.nsys-rep
+[1/6] [========================100%] nsys_tiled_4096.nsys-rep
+
+[2/6] [0%                          ] nsys_tiled_4096.sqlite
+[2/6] [1%                          ] nsys_tiled_4096.sqlite
+[2/6] [2%                          ] nsys_tiled_4096.sqlite
+[2/6] [3%                          ] nsys_tiled_4096.sqlite
+[2/6] [4%                          ] nsys_tiled_4096.sqlite
+[2/6] [5%                          ] nsys_tiled_4096.sqlite
+[2/6] [6%                          ] nsys_tiled_4096.sqlite
+[2/6] [7%                          ] nsys_tiled_4096.sqlite
+[2/6] [8%                          ] nsys_tiled_4096.sqlite
+[2/6] [9%                          ] nsys_tiled_4096.sqlite
+[2/6] [10%                         ] nsys_tiled_4096.sqlite
+[2/6] [11%                         ] nsys_tiled_4096.sqlite
+[2/6] [12%                         ] nsys_tiled_4096.sqlite
+[2/6] [13%                         ] nsys_tiled_4096.sqlite
+[2/6] [14%                         ] nsys_tiled_4096.sqlite
+[2/6] [=15%                        ] nsys_tiled_4096.sqlite
+[2/6] [=16%                        ] nsys_tiled_4096.sqlite
+[2/6] [=17%                        ] nsys_tiled_4096.sqlite
+[2/6] [==18%                       ] nsys_tiled_4096.sqlite
+[2/6] [==19%                       ] nsys_tiled_4096.sqlite
+[2/6] [==20%                       ] nsys_tiled_4096.sqlite
+[2/6] [==21%                       ] nsys_tiled_4096.sqlite
+[2/6] [===22%                      ] nsys_tiled_4096.sqlite
+[2/6] [===23%                      ] nsys_tiled_4096.sqlite
+[2/6] [===24%                      ] nsys_tiled_4096.sqlite
+[2/6] [====25%                     ] nsys_tiled_4096.sqlite
+[2/6] [====26%                     ] nsys_tiled_4096.sqlite
+[2/6] [====27%                     ] nsys_tiled_4096.sqlite
+[2/6] [====28%                     ] nsys_tiled_4096.sqlite
+[2/6] [=====29%                    ] nsys_tiled_4096.sqlite
+[2/6] [=====30%                    ] nsys_tiled_4096.sqlite
+[2/6] [=====31%                    ] nsys_tiled_4096.sqlite
+[2/6] [=====32%                    ] nsys_tiled_4096.sqlite
+[2/6] [======33%                   ] nsys_tiled_4096.sqlite
+[2/6] [======34%                   ] nsys_tiled_4096.sqlite
+[2/6] [======35%                   ] nsys_tiled_4096.sqlite
+[2/6] [=======36%                  ] nsys_tiled_4096.sqlite
+[2/6] [=======37%                  ] nsys_tiled_4096.sqlite
+[2/6] [=======38%                  ] nsys_tiled_4096.sqlite
+[2/6] [=======39%                  ] nsys_tiled_4096.sqlite
+[2/6] [========40%                 ] nsys_tiled_4096.sqlite
+[2/6] [========41%                 ] nsys_tiled_4096.sqlite
+[2/6] [========42%                 ] nsys_tiled_4096.sqlite
+[2/6] [=========43%                ] nsys_tiled_4096.sqlite
+[2/6] [=========44%                ] nsys_tiled_4096.sqlite
+[2/6] [=========45%                ] nsys_tiled_4096.sqlite
+[2/6] [=========46%                ] nsys_tiled_4096.sqlite
+[2/6] [==========47%               ] nsys_tiled_4096.sqlite
+[2/6] [==========48%               ] nsys_tiled_4096.sqlite
+[2/6] [==========49%               ] nsys_tiled_4096.sqlite
+[2/6] [===========50%              ] nsys_tiled_4096.sqlite
+[2/6] [===========51%              ] nsys_tiled_4096.sqlite
+[2/6] [===========52%              ] nsys_tiled_4096.sqlite
+[2/6] [===========53%              ] nsys_tiled_4096.sqlite
+[2/6] [============54%             ] nsys_tiled_4096.sqlite
+[2/6] [============55%             ] nsys_tiled_4096.sqlite
+[2/6] [============56%             ] nsys_tiled_4096.sqlite
+[2/6] [============57%             ] nsys_tiled_4096.sqlite
+[2/6] [=============58%            ] nsys_tiled_4096.sqlite
+[2/6] [=============59%            ] nsys_tiled_4096.sqlite
+[2/6] [=============60%            ] nsys_tiled_4096.sqlite
+[2/6] [==============61%           ] nsys_tiled_4096.sqlite
+[2/6] [==============62%           ] nsys_tiled_4096.sqlite
+[2/6] [==============63%           ] nsys_tiled_4096.sqlite
+[2/6] [==============64%           ] nsys_tiled_4096.sqlite
+[2/6] [===============65%          ] nsys_tiled_4096.sqlite
+[2/6] [===============66%          ] nsys_tiled_4096.sqlite
+[2/6] [===============67%          ] nsys_tiled_4096.sqlite
+[2/6] [================68%         ] nsys_tiled_4096.sqlite
+[2/6] [================69%         ] nsys_tiled_4096.sqlite
+[2/6] [================70%         ] nsys_tiled_4096.sqlite
+[2/6] [================71%         ] nsys_tiled_4096.sqlite
+[2/6] [=================72%        ] nsys_tiled_4096.sqlite
+[2/6] [=================73%        ] nsys_tiled_4096.sqlite
+[2/6] [=================74%        ] nsys_tiled_4096.sqlite
+[2/6] [==================75%       ] nsys_tiled_4096.sqlite
+[2/6] [==================76%       ] nsys_tiled_4096.sqlite
+[2/6] [==================77%       ] nsys_tiled_4096.sqlite
+[2/6] [==================78%       ] nsys_tiled_4096.sqlite
+[2/6] [===================79%      ] nsys_tiled_4096.sqlite
+[2/6] [===================80%      ] nsys_tiled_4096.sqlite
+[2/6] [===================81%      ] nsys_tiled_4096.sqlite
+[2/6] [===================82%      ] nsys_tiled_4096.sqlite
+[2/6] [====================83%     ] nsys_tiled_4096.sqlite
+[2/6] [====================84%     ] nsys_tiled_4096.sqlite
+[2/6] [====================85%     ] nsys_tiled_4096.sqlite
+[2/6] [=====================86%    ] nsys_tiled_4096.sqlite
+[2/6] [=====================87%    ] nsys_tiled_4096.sqlite
+[2/6] [=====================88%    ] nsys_tiled_4096.sqlite
+[2/6] [=====================89%    ] nsys_tiled_4096.sqlite
+[2/6] [======================90%   ] nsys_tiled_4096.sqlite
+[2/6] [======================91%   ] nsys_tiled_4096.sqlite
+[2/6] [======================92%   ] nsys_tiled_4096.sqlite
+[2/6] [=======================93%  ] nsys_tiled_4096.sqlite
+[2/6] [=======================94%  ] nsys_tiled_4096.sqlite
+[2/6] [=======================95%  ] nsys_tiled_4096.sqlite
+[2/6] [=======================96%  ] nsys_tiled_4096.sqlite
+[2/6] [========================97% ] nsys_tiled_4096.sqlite
+[2/6] [========================98% ] nsys_tiled_4096.sqlite
+[2/6] [========================99% ] nsys_tiled_4096.sqlite
+[2/6] [========================100%] nsys_tiled_4096.sqlite
+[2/6] [========================100%] nsys_tiled_4096.sqlite
+[3/6] Executing 'cuda_api_sum' stats report
+
+ Time (%)  Total Time (ns)  Num Calls    Avg (ns)       Med (ns)      Min (ns)     Max (ns)    StdDev (ns)                    Name                  
+ --------  ---------------  ---------  -------------  -------------  -----------  -----------  ------------  ---------------------------------------
+     78.3      382,461,220          2  191,230,610.0  191,230,610.0  143,999,818  238,461,402  66,794,426.6  cudaEventSynchronize                   
+     19.5       95,494,631          6   15,915,771.8   15,813,002.5   13,998,223   18,238,851   1,674,157.3  cudaMemcpy                             
+      1.6        7,995,556         10      799,555.6      339,981.5       11,579    2,629,697     942,630.7  cudaFree                               
+      0.4        1,839,743          9      204,415.9       89,616.0        3,536      962,756     294,372.5  cudaMalloc                             
+      0.0          216,586          8       27,073.3        9,466.5        1,440       85,559      35,477.5  cudaDeviceSynchronize                  
+      0.0          175,128        880          199.0          154.0           89        3,952         191.7  cuGetProcAddress_v2                    
+      0.0          157,280          2       78,640.0       78,640.0       33,425      123,855      63,943.7  cudaLaunchKernel                       
+      0.0           70,055          1       70,055.0       70,055.0       70,055       70,055           0.0  cuLibraryLoadData                      
+      0.0           38,363          4        9,590.8        9,894.5        5,128       13,446       4,366.6  cudaEventRecord                        
+      0.0           17,387         20          869.4          525.5          342        6,504       1,340.9  cudaEventDestroy                       
+      0.0           16,535         18          918.6          391.0          351        9,385       2,115.8  cudaEventCreateWithFlags               
+      0.0           15,912          1       15,912.0       15,912.0       15,912       15,912           0.0  cudaMemGetInfo                         
+      0.0            5,100          4        1,275.0        1,124.5          821        2,030         538.5  cuInit                                 
+      0.0            2,856          3          952.0          823.0          545        1,488         484.6  cudaGetDriverEntryPointByVersion_v12050
+      0.0            2,232          2        1,116.0        1,116.0          541        1,691         813.2  cudaEventCreate                        
+      0.0            1,713          3          571.0          202.0          134        1,377         698.8  cuModuleGetLoadingMode                 
+      0.0            1,192          2          596.0          596.0          442          750         217.8  cuKernelGetName                        
+      0.0              570          1          570.0          570.0          570          570           0.0  cudaGetDeviceProperties_v12000         
+      0.0              344          1          344.0          344.0          344          344           0.0  cuLibraryGetKernel                     
+
+[4/6] Executing 'cuda_gpu_kern_sum' stats report
+
+ Time (%)  Total Time (ns)  Instances    Avg (ns)       Med (ns)      Min (ns)     Max (ns)    StdDev (ns)                                        Name                                     
+ --------  ---------------  ---------  -------------  -------------  -----------  -----------  ------------  ------------------------------------------------------------------------------
+    100.0      382,436,571          2  191,218,285.5  191,218,285.5  143,989,680  238,446,891  66,791,334.4  void matrixMultTiled<(int)32>(const float *, const float *, float *, int, int)
+
+[5/6] Executing 'cuda_gpu_mem_time_sum' stats report
+
+ Time (%)  Total Time (ns)  Count    Avg (ns)      Med (ns)     Min (ns)    Max (ns)   StdDev (ns)           Operation          
+ --------  ---------------  -----  ------------  ------------  ----------  ----------  -----------  ----------------------------
+     66.6       62,177,207      4  15,544,301.8  15,376,615.0  13,779,998  17,643,979  1,813,788.2  [CUDA memcpy Host-to-Device]
+     33.4       31,182,539      2  15,591,269.5  15,591,269.5  14,529,595  16,652,944  1,501,434.5  [CUDA memcpy Device-to-Host]
+
+[6/6] Executing 'cuda_gpu_mem_size_sum' stats report
+
+ Total (MB)  Count  Avg (MB)  Med (MB)  Min (MB)  Max (MB)  StdDev (MB)           Operation          
+ ----------  -----  --------  --------  --------  --------  -----------  ----------------------------
+    268.435      4    67.109    67.109    67.109    67.109        0.000  [CUDA memcpy Host-to-Device]
+    134.218      2    67.109    67.109    67.109    67.109        0.000  [CUDA memcpy Device-to-Host]
+
+Generated:
+	/content/nsys_tiled_4096.nsys-rep
+	/content/nsys_tiled_4096.sqlite
+
+
+========================================================================
+nsys profile --trace=cuda --sample=none --cpuctxsw=none --stats=true --force-overwrite=true -o nsys_cublas_4096 ./matmul_large 4096 cublas 1
+GPU: Tesla T4, CC 7.5
+N,method,block,repeat,alloc_ms,h2d_ms,kernel_ms,kernel_host_ms,d2h_ms,free_ms,e2e_ms,full_ms,gflops,max_error,checked_elements,verified
+N=4096, three matrices: 192 MiB per host/device
+4096,cublas,0,1,1.08914,31.312332,38.166687,38.18465,14.363744,3.441316,83.860726,88.391182,3601.0187,0.000112588961,320,1
+Collecting data...
+Generating '/tmp/nsys-report-4382.qdstrm'
+
+[1/6] [0%                          ] nsys_cublas_4096.nsys-rep
+[1/6] [0%                          ] nsys_cublas_4096.nsys-rep
+[1/6] [5%                          ] nsys_cublas_4096.nsys-rep
+[1/6] [8%                          ] nsys_cublas_4096.nsys-rep
+[1/6] [9%                          ] nsys_cublas_4096.nsys-rep
+[1/6] [=======================96%  ] nsys_cublas_4096.nsys-rep
+[1/6] [========================100%] nsys_cublas_4096.nsys-rep
+[1/6] [========================100%] nsys_cublas_4096.nsys-rep
+
+[2/6] [0%                          ] nsys_cublas_4096.sqlite
+[2/6] [1%                          ] nsys_cublas_4096.sqlite
+[2/6] [2%                          ] nsys_cublas_4096.sqlite
+[2/6] [3%                          ] nsys_cublas_4096.sqlite
+[2/6] [4%                          ] nsys_cublas_4096.sqlite
+[2/6] [5%                          ] nsys_cublas_4096.sqlite
+[2/6] [6%                          ] nsys_cublas_4096.sqlite
+[2/6] [7%                          ] nsys_cublas_4096.sqlite
+[2/6] [8%                          ] nsys_cublas_4096.sqlite
+[2/6] [9%                          ] nsys_cublas_4096.sqlite
+[2/6] [10%                         ] nsys_cublas_4096.sqlite
+[2/6] [11%                         ] nsys_cublas_4096.sqlite
+[2/6] [12%                         ] nsys_cublas_4096.sqlite
+[2/6] [13%                         ] nsys_cublas_4096.sqlite
+[2/6] [14%                         ] nsys_cublas_4096.sqlite
+[2/6] [=15%                        ] nsys_cublas_4096.sqlite
+[2/6] [=16%                        ] nsys_cublas_4096.sqlite
+[2/6] [=17%                        ] nsys_cublas_4096.sqlite
+[2/6] [==18%                       ] nsys_cublas_4096.sqlite
+[2/6] [==19%                       ] nsys_cublas_4096.sqlite
+[2/6] [==20%                       ] nsys_cublas_4096.sqlite
+[2/6] [==21%                       ] nsys_cublas_4096.sqlite
+[2/6] [===22%                      ] nsys_cublas_4096.sqlite
+[2/6] [===23%                      ] nsys_cublas_4096.sqlite
+[2/6] [===24%                      ] nsys_cublas_4096.sqlite
+[2/6] [====25%                     ] nsys_cublas_4096.sqlite
+[2/6] [====26%                     ] nsys_cublas_4096.sqlite
+[2/6] [====27%                     ] nsys_cublas_4096.sqlite
+[2/6] [====28%                     ] nsys_cublas_4096.sqlite
+[2/6] [=====29%                    ] nsys_cublas_4096.sqlite
+[2/6] [=====30%                    ] nsys_cublas_4096.sqlite
+[2/6] [=====31%                    ] nsys_cublas_4096.sqlite
+[2/6] [=====32%                    ] nsys_cublas_4096.sqlite
+[2/6] [======33%                   ] nsys_cublas_4096.sqlite
+[2/6] [======34%                   ] nsys_cublas_4096.sqlite
+[2/6] [======35%                   ] nsys_cublas_4096.sqlite
+[2/6] [=======36%                  ] nsys_cublas_4096.sqlite
+[2/6] [=======37%                  ] nsys_cublas_4096.sqlite
+[2/6] [=======38%                  ] nsys_cublas_4096.sqlite
+[2/6] [=======39%                  ] nsys_cublas_4096.sqlite
+[2/6] [========40%                 ] nsys_cublas_4096.sqlite
+[2/6] [========41%                 ] nsys_cublas_4096.sqlite
+[2/6] [========42%                 ] nsys_cublas_4096.sqlite
+[2/6] [=========43%                ] nsys_cublas_4096.sqlite
+[2/6] [=========44%                ] nsys_cublas_4096.sqlite
+[2/6] [=========45%                ] nsys_cublas_4096.sqlite
+[2/6] [=========46%                ] nsys_cublas_4096.sqlite
+[2/6] [==========47%               ] nsys_cublas_4096.sqlite
+[2/6] [==========48%               ] nsys_cublas_4096.sqlite
+[2/6] [==========49%               ] nsys_cublas_4096.sqlite
+[2/6] [===========50%              ] nsys_cublas_4096.sqlite
+[2/6] [===========51%              ] nsys_cublas_4096.sqlite
+[2/6] [===========52%              ] nsys_cublas_4096.sqlite
+[2/6] [===========53%              ] nsys_cublas_4096.sqlite
+[2/6] [============54%             ] nsys_cublas_4096.sqlite
+[2/6] [============55%             ] nsys_cublas_4096.sqlite
+[2/6] [============56%             ] nsys_cublas_4096.sqlite
+[2/6] [============57%             ] nsys_cublas_4096.sqlite
+[2/6] [=============58%            ] nsys_cublas_4096.sqlite
+[2/6] [=============59%            ] nsys_cublas_4096.sqlite
+[2/6] [=============60%            ] nsys_cublas_4096.sqlite
+[2/6] [==============61%           ] nsys_cublas_4096.sqlite
+[2/6] [==============62%           ] nsys_cublas_4096.sqlite
+[2/6] [==============63%           ] nsys_cublas_4096.sqlite
+[2/6] [==============64%           ] nsys_cublas_4096.sqlite
+[2/6] [===============65%          ] nsys_cublas_4096.sqlite
+[2/6] [===============66%          ] nsys_cublas_4096.sqlite
+[2/6] [===============67%          ] nsys_cublas_4096.sqlite
+[2/6] [================68%         ] nsys_cublas_4096.sqlite
+[2/6] [================69%         ] nsys_cublas_4096.sqlite
+[2/6] [================70%         ] nsys_cublas_4096.sqlite
+[2/6] [================71%         ] nsys_cublas_4096.sqlite
+[2/6] [=================72%        ] nsys_cublas_4096.sqlite
+[2/6] [=================73%        ] nsys_cublas_4096.sqlite
+[2/6] [=================74%        ] nsys_cublas_4096.sqlite
+[2/6] [==================75%       ] nsys_cublas_4096.sqlite
+[2/6] [==================76%       ] nsys_cublas_4096.sqlite
+[2/6] [==================77%       ] nsys_cublas_4096.sqlite
+[2/6] [==================78%       ] nsys_cublas_4096.sqlite
+[2/6] [===================79%      ] nsys_cublas_4096.sqlite
+[2/6] [===================80%      ] nsys_cublas_4096.sqlite
+[2/6] [===================81%      ] nsys_cublas_4096.sqlite
+[2/6] [===================82%      ] nsys_cublas_4096.sqlite
+[2/6] [====================83%     ] nsys_cublas_4096.sqlite
+[2/6] [====================84%     ] nsys_cublas_4096.sqlite
+[2/6] [====================85%     ] nsys_cublas_4096.sqlite
+[2/6] [=====================86%    ] nsys_cublas_4096.sqlite
+[2/6] [=====================87%    ] nsys_cublas_4096.sqlite
+[2/6] [=====================88%    ] nsys_cublas_4096.sqlite
+[2/6] [=====================89%    ] nsys_cublas_4096.sqlite
+[2/6] [======================90%   ] nsys_cublas_4096.sqlite
+[2/6] [======================91%   ] nsys_cublas_4096.sqlite
+[2/6] [======================92%   ] nsys_cublas_4096.sqlite
+[2/6] [=======================93%  ] nsys_cublas_4096.sqlite
+[2/6] [=======================94%  ] nsys_cublas_4096.sqlite
+[2/6] [=======================95%  ] nsys_cublas_4096.sqlite
+[2/6] [=======================96%  ] nsys_cublas_4096.sqlite
+[2/6] [========================97% ] nsys_cublas_4096.sqlite
+[2/6] [========================98% ] nsys_cublas_4096.sqlite
+[2/6] [========================99% ] nsys_cublas_4096.sqlite
+[2/6] [========================100%] nsys_cublas_4096.sqlite
+[2/6] [========================100%] nsys_cublas_4096.sqlite
+[3/6] Executing 'cuda_api_sum' stats report
+
+ Time (%)  Total Time (ns)  Num Calls    Avg (ns)      Med (ns)     Min (ns)    Max (ns)   StdDev (ns)                   Name                  
+ --------  ---------------  ---------  ------------  ------------  ----------  ----------  -----------  ---------------------------------------
+     50.3       88,755,374          6  14,792,562.3  14,377,369.5  14,197,509  16,996,215  1,088,300.2  cudaMemcpy                             
+     44.4       78,384,479          2  39,192,239.5  39,192,239.5  38,105,625  40,278,854  1,536,705.0  cudaEventSynchronize                   
+      4.1        7,189,867         10     718,986.7     205,675.0      10,704   2,133,962    848,334.2  cudaFree                               
+      1.0        1,725,233          9     191,692.6      98,259.0       3,392     858,456    259,057.5  cudaMalloc                             
+      0.1          195,494          8      24,436.8       6,770.0       1,305      86,555     36,870.6  cudaDeviceSynchronize                  
+      0.1          166,982        880         189.8         147.0          85       8,717        306.9  cuGetProcAddress_v2                    
+      0.0           64,671          2      32,335.5      32,335.5      21,172      43,499     15,787.6  cudaLaunchKernel                       
+      0.0           35,603          4       8,900.8       8,617.0       3,522      14,847      4,752.1  cudaEventRecord                        
+      0.0           16,057         18         892.1         385.0         355       8,900      2,003.0  cudaEventCreateWithFlags               
+      0.0           15,904         20         795.2         451.5         339       6,085      1,260.0  cudaEventDestroy                       
+      0.0           15,447          1      15,447.0      15,447.0      15,447      15,447          0.0  cudaMemGetInfo                         
+      0.0            4,609          4       1,152.3       1,113.5         836       1,546        353.9  cuInit                                 
+      0.0            4,208          2       2,104.0       2,104.0       1,742       2,466        511.9  cudaEventCreate                        
+      0.0            2,979          3         993.0         669.0         616       1,694        607.7  cudaGetDriverEntryPointByVersion_v12050
+      0.0            1,008          3         336.0         191.0         111         706        322.9  cuModuleGetLoadingMode                 
+      0.0              968          2         484.0         484.0         458         510         36.8  cuKernelGetName                        
+      0.0              370          1         370.0         370.0         370         370          0.0  cudaGetDeviceProperties_v12000         
+
+[4/6] Executing 'cuda_gpu_kern_sum' stats report
+
+ Time (%)  Total Time (ns)  Instances    Avg (ns)      Med (ns)     Min (ns)    Max (ns)   StdDev (ns)          Name         
+ --------  ---------------  ---------  ------------  ------------  ----------  ----------  -----------  ---------------------
+    100.0       78,389,351          2  39,194,675.5  39,194,675.5  38,101,257  40,288,094  1,546,327.3  volta_sgemm_128x64_nn
+
+[5/6] Executing 'cuda_gpu_mem_time_sum' stats report
+
+ Time (%)  Total Time (ns)  Count    Avg (ns)      Med (ns)     Min (ns)    Max (ns)   StdDev (ns)           Operation          
+ --------  ---------------  -----  ------------  ------------  ----------  ----------  -----------  ----------------------------
+     67.8       58,673,446      4  14,668,361.5  14,262,859.5  13,991,260  16,156,467  1,003,730.8  [CUDA memcpy Host-to-Device]
+     32.2       27,803,547      2  13,901,773.5  13,901,773.5  13,813,502  13,990,045    124,834.8  [CUDA memcpy Device-to-Host]
+
+[6/6] Executing 'cuda_gpu_mem_size_sum' stats report
+
+ Total (MB)  Count  Avg (MB)  Med (MB)  Min (MB)  Max (MB)  StdDev (MB)           Operation          
+ ----------  -----  --------  --------  --------  --------  -----------  ----------------------------
+    268.435      4    67.109    67.109    67.109    67.109        0.000  [CUDA memcpy Host-to-Device]
+    134.218      2    67.109    67.109    67.109    67.109        0.000  [CUDA memcpy Device-to-Host]
+
+Generated:
+	/content/nsys_cublas_4096.nsys-rep
+	/content/nsys_cublas_4096.sqlite
+
+
+========================================================================
+nsys profile --trace=cuda --sample=none --cpuctxsw=none --stats=true --force-overwrite=true -o nsys_cublas_8192 ./matmul_large 8192 cublas 1
+GPU: Tesla T4, CC 7.5
+N,method,block,repeat,alloc_ms,h2d_ms,kernel_ms,kernel_host_ms,d2h_ms,free_ms,e2e_ms,full_ms,gflops,max_error,checked_elements,verified
+N=8192, three matrices: 768 MiB per host/device
+8192,cublas,0,1,2.146112,133.834989,278.240204,278.277667,58.952357,4.839447,471.065013,478.050572,3951.66339,0.000288628398,320,1
+Collecting data...
+Generating '/tmp/nsys-report-d46c.qdstrm'
+
+[1/6] [0%                          ] nsys_cublas_8192.nsys-rep
+[1/6] [0%                          ] nsys_cublas_8192.nsys-rep
+[1/6] [======================90%   ] nsys_cublas_8192.nsys-rep
+[1/6] [=======================93%  ] nsys_cublas_8192.nsys-rep
+[1/6] [=======================94%  ] nsys_cublas_8192.nsys-rep
+[1/6] [=======================95%  ] nsys_cublas_8192.nsys-rep
+[1/6] [=======================96%  ] nsys_cublas_8192.nsys-rep
+[1/6] [========================100%] nsys_cublas_8192.nsys-rep
+[1/6] [========================100%] nsys_cublas_8192.nsys-rep
+
+[2/6] [0%                          ] nsys_cublas_8192.sqlite
+[2/6] [1%                          ] nsys_cublas_8192.sqlite
+[2/6] [2%                          ] nsys_cublas_8192.sqlite
+[2/6] [3%                          ] nsys_cublas_8192.sqlite
+[2/6] [4%                          ] nsys_cublas_8192.sqlite
+[2/6] [5%                          ] nsys_cublas_8192.sqlite
+[2/6] [6%                          ] nsys_cublas_8192.sqlite
+[2/6] [7%                          ] nsys_cublas_8192.sqlite
+[2/6] [8%                          ] nsys_cublas_8192.sqlite
+[2/6] [9%                          ] nsys_cublas_8192.sqlite
+[2/6] [10%                         ] nsys_cublas_8192.sqlite
+[2/6] [11%                         ] nsys_cublas_8192.sqlite
+[2/6] [12%                         ] nsys_cublas_8192.sqlite
+[2/6] [13%                         ] nsys_cublas_8192.sqlite
+[2/6] [14%                         ] nsys_cublas_8192.sqlite
+[2/6] [=15%                        ] nsys_cublas_8192.sqlite
+[2/6] [=16%                        ] nsys_cublas_8192.sqlite
+[2/6] [=17%                        ] nsys_cublas_8192.sqlite
+[2/6] [==18%                       ] nsys_cublas_8192.sqlite
+[2/6] [==19%                       ] nsys_cublas_8192.sqlite
+[2/6] [==20%                       ] nsys_cublas_8192.sqlite
+[2/6] [==21%                       ] nsys_cublas_8192.sqlite
+[2/6] [===22%                      ] nsys_cublas_8192.sqlite
+[2/6] [===23%                      ] nsys_cublas_8192.sqlite
+[2/6] [===24%                      ] nsys_cublas_8192.sqlite
+[2/6] [====25%                     ] nsys_cublas_8192.sqlite
+[2/6] [====26%                     ] nsys_cublas_8192.sqlite
+[2/6] [====27%                     ] nsys_cublas_8192.sqlite
+[2/6] [====28%                     ] nsys_cublas_8192.sqlite
+[2/6] [=====29%                    ] nsys_cublas_8192.sqlite
+[2/6] [=====30%                    ] nsys_cublas_8192.sqlite
+[2/6] [=====31%                    ] nsys_cublas_8192.sqlite
+[2/6] [=====32%                    ] nsys_cublas_8192.sqlite
+[2/6] [======33%                   ] nsys_cublas_8192.sqlite
+[2/6] [======34%                   ] nsys_cublas_8192.sqlite
+[2/6] [======35%                   ] nsys_cublas_8192.sqlite
+[2/6] [=======36%                  ] nsys_cublas_8192.sqlite
+[2/6] [=======37%                  ] nsys_cublas_8192.sqlite
+[2/6] [=======38%                  ] nsys_cublas_8192.sqlite
+[2/6] [=======39%                  ] nsys_cublas_8192.sqlite
+[2/6] [========40%                 ] nsys_cublas_8192.sqlite
+[2/6] [========41%                 ] nsys_cublas_8192.sqlite
+[2/6] [========42%                 ] nsys_cublas_8192.sqlite
+[2/6] [=========43%                ] nsys_cublas_8192.sqlite
+[2/6] [=========44%                ] nsys_cublas_8192.sqlite
+[2/6] [=========45%                ] nsys_cublas_8192.sqlite
+[2/6] [=========46%                ] nsys_cublas_8192.sqlite
+[2/6] [==========47%               ] nsys_cublas_8192.sqlite
+[2/6] [==========48%               ] nsys_cublas_8192.sqlite
+[2/6] [==========49%               ] nsys_cublas_8192.sqlite
+[2/6] [===========50%              ] nsys_cublas_8192.sqlite
+[2/6] [===========51%              ] nsys_cublas_8192.sqlite
+[2/6] [===========52%              ] nsys_cublas_8192.sqlite
+[2/6] [===========53%              ] nsys_cublas_8192.sqlite
+[2/6] [============54%             ] nsys_cublas_8192.sqlite
+[2/6] [============55%             ] nsys_cublas_8192.sqlite
+[2/6] [============56%             ] nsys_cublas_8192.sqlite
+[2/6] [============57%             ] nsys_cublas_8192.sqlite
+[2/6] [=============58%            ] nsys_cublas_8192.sqlite
+[2/6] [=============59%            ] nsys_cublas_8192.sqlite
+[2/6] [=============60%            ] nsys_cublas_8192.sqlite
+[2/6] [==============61%           ] nsys_cublas_8192.sqlite
+[2/6] [==============62%           ] nsys_cublas_8192.sqlite
+[2/6] [==============63%           ] nsys_cublas_8192.sqlite
+[2/6] [==============64%           ] nsys_cublas_8192.sqlite
+[2/6] [===============65%          ] nsys_cublas_8192.sqlite
+[2/6] [===============66%          ] nsys_cublas_8192.sqlite
+[2/6] [===============67%          ] nsys_cublas_8192.sqlite
+[2/6] [================68%         ] nsys_cublas_8192.sqlite
+[2/6] [================69%         ] nsys_cublas_8192.sqlite
+[2/6] [================70%         ] nsys_cublas_8192.sqlite
+[2/6] [================71%         ] nsys_cublas_8192.sqlite
+[2/6] [=================72%        ] nsys_cublas_8192.sqlite
+[2/6] [=================73%        ] nsys_cublas_8192.sqlite
+[2/6] [=================74%        ] nsys_cublas_8192.sqlite
+[2/6] [==================75%       ] nsys_cublas_8192.sqlite
+[2/6] [==================76%       ] nsys_cublas_8192.sqlite
+[2/6] [==================77%       ] nsys_cublas_8192.sqlite
+[2/6] [==================78%       ] nsys_cublas_8192.sqlite
+[2/6] [===================79%      ] nsys_cublas_8192.sqlite
+[2/6] [===================80%      ] nsys_cublas_8192.sqlite
+[2/6] [===================81%      ] nsys_cublas_8192.sqlite
+[2/6] [===================82%      ] nsys_cublas_8192.sqlite
+[2/6] [====================83%     ] nsys_cublas_8192.sqlite
+[2/6] [====================84%     ] nsys_cublas_8192.sqlite
+[2/6] [====================85%     ] nsys_cublas_8192.sqlite
+[2/6] [=====================86%    ] nsys_cublas_8192.sqlite
+[2/6] [=====================87%    ] nsys_cublas_8192.sqlite
+[2/6] [=====================88%    ] nsys_cublas_8192.sqlite
+[2/6] [=====================89%    ] nsys_cublas_8192.sqlite
+[2/6] [======================90%   ] nsys_cublas_8192.sqlite
+[2/6] [======================91%   ] nsys_cublas_8192.sqlite
+[2/6] [======================92%   ] nsys_cublas_8192.sqlite
+[2/6] [=======================93%  ] nsys_cublas_8192.sqlite
+[2/6] [=======================94%  ] nsys_cublas_8192.sqlite
+[2/6] [=======================95%  ] nsys_cublas_8192.sqlite
+[2/6] [=======================96%  ] nsys_cublas_8192.sqlite
+[2/6] [========================97% ] nsys_cublas_8192.sqlite
+[2/6] [========================98% ] nsys_cublas_8192.sqlite
+[2/6] [========================99% ] nsys_cublas_8192.sqlite
+[2/6] [========================100%] nsys_cublas_8192.sqlite
+[2/6] [========================100%] nsys_cublas_8192.sqlite
+[3/6] Executing 'cuda_api_sum' stats report
+
+ Time (%)  Total Time (ns)  Num Calls    Avg (ns)       Med (ns)      Min (ns)     Max (ns)    StdDev (ns)                    Name                  
+ --------  ---------------  ---------  -------------  -------------  -----------  -----------  ------------  ---------------------------------------
+     59.6      570,862,483          2  285,431,241.5  285,431,241.5  278,154,784  292,707,699  10,290,464.9  cudaEventSynchronize                   
+     39.0      373,185,037          6   62,197,506.2   58,570,909.0   57,119,700   76,628,649   7,591,413.7  cudaMemcpy                             
+      1.1       10,170,394         10    1,017,039.4      485,028.5       16,045    2,284,488   1,018,938.1  cudaFree                               
+      0.3        2,855,326          9      317,258.4      130,539.0        3,776    1,044,725     396,631.7  cudaMalloc                             
+      0.0          205,322          8       25,665.3        9,340.5        1,867       81,328      33,148.9  cudaDeviceSynchronize                  
+      0.0          173,693        880          197.4          154.5           97        3,466         172.1  cuGetProcAddress_v2                    
+      0.0           67,425          2       33,712.5       33,712.5       31,050       36,375       3,765.3  cudaLaunchKernel                       
+      0.0           35,925          4        8,981.3        8,530.5        4,087       14,777       4,439.2  cudaEventRecord                        
+      0.0           25,600         20        1,280.0          765.0          519        8,511       1,746.7  cudaEventDestroy                       
+      0.0           16,773          1       16,773.0       16,773.0       16,773       16,773           0.0  cudaMemGetInfo                         
+      0.0           16,138         18          896.6          407.5          376        8,506       1,902.3  cudaEventCreateWithFlags               
+      0.0            5,377          4        1,344.3        1,286.0          743        2,062         668.9  cuInit                                 
+      0.0            4,547          2        2,273.5        2,273.5        1,920        2,627         499.9  cudaEventCreate                        
+      0.0            3,492          3        1,164.0        1,095.0          592        1,805         609.4  cudaGetDriverEntryPointByVersion_v12050
+      0.0            1,263          3          421.0          217.0          121          925         439.1  cuModuleGetLoadingMode                 
+      0.0              902          2          451.0          451.0          437          465          19.8  cuKernelGetName                        
+      0.0              527          1          527.0          527.0          527          527           0.0  cudaGetDeviceProperties_v12000         
+
+[4/6] Executing 'cuda_gpu_kern_sum' stats report
+
+ Time (%)  Total Time (ns)  Instances    Avg (ns)       Med (ns)      Min (ns)     Max (ns)    StdDev (ns)           Name         
+ --------  ---------------  ---------  -------------  -------------  -----------  -----------  ------------  ---------------------
+    100.0      570,852,473          2  285,426,236.5  285,426,236.5  278,150,528  292,701,945  10,289,405.6  volta_sgemm_128x64_nn
+
+[5/6] Executing 'cuda_gpu_mem_time_sum' stats report
+
+ Time (%)  Total Time (ns)  Count    Avg (ns)      Med (ns)     Min (ns)    Max (ns)   StdDev (ns)           Operation          
+ --------  ---------------  -----  ------------  ------------  ----------  ----------  -----------  ----------------------------
+     68.8      255,214,446      4  63,803,611.5  61,242,280.0  56,893,229  75,836,657  8,696,923.3  [CUDA memcpy Host-to-Device]
+     31.2      115,619,378      2  57,809,689.0  57,809,689.0  57,186,284  58,433,094    881,627.8  [CUDA memcpy Device-to-Host]
+
+[6/6] Executing 'cuda_gpu_mem_size_sum' stats report
+
+ Total (MB)  Count  Avg (MB)  Med (MB)  Min (MB)  Max (MB)  StdDev (MB)           Operation          
+ ----------  -----  --------  --------  --------  --------  -----------  ----------------------------
+  1,073.742      4   268.435   268.435   268.435   268.435        0.000  [CUDA memcpy Host-to-Device]
+    536.871      2   268.435   268.435   268.435   268.435        0.000  [CUDA memcpy Device-to-Host]
+
+Generated:
+	/content/nsys_cublas_8192.nsys-rep
+	/content/nsys_cublas_8192.sqlite
+

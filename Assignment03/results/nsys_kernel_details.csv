@@ -1,0 +1,5 @@
+N,method,Time (%),Total Time (ns),Instances,Avg (ns),Med (ns),Min (ns),Max (ns),StdDev (ns),Name
+4096,naive,100.0,485859056,2,242929528.0,242929528.0,216128902,269730154,37901808.8,"matrixMult(const float *, const float *, float *, int, int)"
+4096,tiled,100.0,382436571,2,191218285.5,191218285.5,143989680,238446891,66791334.4,"void matrixMultTiled<(int)32>(const float *, const float *, float *, int, int)"
+4096,cublas,100.0,78389351,2,39194675.5,39194675.5,38101257,40288094,1546327.3,volta_sgemm_128x64_nn
+8192,cublas,100.0,570852473,2,285426236.5,285426236.5,278150528,292701945,10289405.6,volta_sgemm_128x64_nn
