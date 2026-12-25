@@ -1,0 +1,2 @@
+N,ranks,threads_min,threads_max,px,py,nodes,ranks_per_node_min,ranks_per_node_max,iterations,time_s,max_change,max_error,converged
+384,1,1,1,1,1,1,1,1,50,35.90767131,8.72182104317e-09,1.91028677321e-08,1

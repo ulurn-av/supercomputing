@@ -1,0 +1,25 @@
+n01p-25
+NodeName=n01p-25 CPUs=288 Boards=1 SocketsPerBoard=1 CoresPerSocket=72 ThreadsPerCore=4 RealMemory=96382
+UpTime=338-14:29:18
+g++ (GCC) 4.8.5 20150623 (Red Hat 4.8.5-39)
+Copyright (C) 2015 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+mpicxx -O3 -std=c++11 -fopenmp main.cpp -o poisson
+N,ranks,threads_min,threads_max,px,py,nodes,ranks_per_node_min,ranks_per_node_max,iterations,time_s,max_change,max_error,converged
+256,1,1,1,1,1,1,1,1,28,5.96250960976,6.93227031334e-09,6.72419853132e-09,1
+N,ranks,threads_min,threads_max,px,py,nodes,ranks_per_node_min,ranks_per_node_max,iterations,time_s,max_change,max_error,converged
+288,1,1,1,1,1,1,1,1,33,9.77790199965,6.66387789394e-09,8.18572676309e-09,1
+N,ranks,threads_min,threads_max,px,py,nodes,ranks_per_node_min,ranks_per_node_max,iterations,time_s,max_change,max_error,converged
+320,1,1,1,1,1,1,1,1,38,15.8557298668,8.25312795882e-09,1.25409918006e-08,1
+N,ranks,threads_min,threads_max,px,py,nodes,ranks_per_node_min,ranks_per_node_max,iterations,time_s,max_change,max_error,converged
+352,1,1,1,1,1,1,1,1,44,23.8112254106,7.68028174392e-09,1.4140160598e-08,1
+N,ranks,threads_min,threads_max,px,py,nodes,ranks_per_node_min,ranks_per_node_max,iterations,time_s,max_change,max_error,converged
+384,1,1,1,1,1,1,1,1,50,35.90767131,8.72182104317e-09,1.91028677321e-08,1
+N,ranks,threads_min,threads_max,px,py,nodes,ranks_per_node_min,ranks_per_node_max,iterations,time_s,max_change,max_error,converged
+384,1,1,1,1,1,1,1,1,50,35.90767131,8.72182104317e-09,1.91028677321e-08,1
+384,2,1,1,2,1,1,2,2,50,29.4039984941,8.72182104317e-09,1.91028677321e-08,1
+384,4,1,1,2,2,1,4,4,50,24.6831259392,8.72182104317e-09,1.91028677321e-08,1
+384,8,1,1,4,2,1,8,8,50,13.390005134,8.72182104317e-09,1.91028677321e-08,1
+384,16,1,1,4,4,1,16,16,50,6.69961766899,8.72182104317e-09,1.91028677321e-08,1

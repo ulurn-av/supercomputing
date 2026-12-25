@@ -1,0 +1,8 @@
+N,ranks,threads_min,threads_max,px,py,nodes,ranks_per_node_min,ranks_per_node_max,iterations,time_s,max_change,max_error,converged
+384,2,1,1,2,1,1,2,2,50,29.4039984941,8.72182104317e-09,1.91028677321e-08,1
+N,ranks,threads_min,threads_max,px,py,nodes,ranks_per_node_min,ranks_per_node_max,iterations,time_s,max_change,max_error,converged
+384,4,1,1,2,2,1,4,4,50,24.6831259392,8.72182104317e-09,1.91028677321e-08,1
+N,ranks,threads_min,threads_max,px,py,nodes,ranks_per_node_min,ranks_per_node_max,iterations,time_s,max_change,max_error,converged
+384,8,1,1,4,2,1,8,8,50,13.390005134,8.72182104317e-09,1.91028677321e-08,1
+N,ranks,threads_min,threads_max,px,py,nodes,ranks_per_node_min,ranks_per_node_max,iterations,time_s,max_change,max_error,converged
+384,16,1,1,4,4,1,16,16,50,6.69961766899,8.72182104317e-09,1.91028677321e-08,1

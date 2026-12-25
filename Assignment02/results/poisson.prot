@@ -1,0 +1,175 @@
+# LOGFILE-NAME was modified.
+LOGFILE-NAME "results/poisson.single.stf"
+# PROGNAME was not set explicitly.
+PROGNAME "./poisson"
+# LOGFILE-FORMAT was modified.
+LOGFILE-FORMAT "SINGLESTF"
+# EXTENDED-VTF was not set explicitly.
+EXTENDED-VTF OFF
+# PROTOFILE-NAME was not set explicitly.
+PROTOFILE-NAME "results/poisson.prot"
+# LOGFILE-PREFIX was not set explicitly.
+LOGFILE-PREFIX "/home/mon.nsu.course/voro_a_v/Assignment02"
+# CURRENT-DIR was not set explicitly.
+CURRENT-DIR "/home/mon.nsu.course/voro_a_v/Assignment02"
+# VERBOSE was not set explicitly.
+VERBOSE 1
+# LOGFILE-RANK was not set explicitly.
+LOGFILE-RANK 0
+# STOPFILE-NAME was not set explicitly.
+# PLUGIN was not set explicitly.
+# STATE was not set explicitly.
+
+STATE "SYSTEM:*" OFF
+
+# SYMBOL was not set explicitly.
+# ACTIVITY was not set explicitly.
+# KEEP-RAW-EVENTS was not set explicitly.
+KEEP-RAW-EVENTS OFF
+# COMPRESS-TRACE was not set explicitly.
+COMPRESS-TRACE OFF
+# COMPRESS-RAW-DATA was not set explicitly.
+COMPRESS-RAW-DATA ON
+# START-PAUSED was not set explicitly.
+START-PAUSED OFF
+# DETAILED-STATES was not set explicitly.
+DETAILED-STATES 0
+# DEMANGLE was not set explicitly.
+DEMANGLE OFF
+# ENTER-USERCODE was not set explicitly.
+ENTER-USERCODE ON
+# COUNTER was not set explicitly.
+# INTERNAL-MPI was not set explicitly.
+INTERNAL-MPI ON
+# PCTRACE was not set explicitly.
+PCTRACE 1:0
+# PCTRACE-FAST was not set explicitly.
+PCTRACE-FAST ON
+# PCTRACE-CACHE was not set explicitly.
+PCTRACE-CACHE ON
+# IGNORE-CODE was not set explicitly.
+# PROCESS was not set explicitly.
+# CLUSTER was not set explicitly.
+# TIME-WINDOWS was not set explicitly.
+# MEM-BLOCKSIZE was not set explicitly.
+MEM-BLOCKSIZE 2097152
+# MEM-MAXBLOCKS was not set explicitly.
+MEM-MAXBLOCKS 4096
+# MEM-MINBLOCKS was not set explicitly.
+MEM-MINBLOCKS 0
+# MEM-INFO was not set explicitly.
+MEM-INFO 524288000
+# AUTOFLUSH was not set explicitly.
+AUTOFLUSH ON
+# MEM-FLUSHBLOCKS was not set explicitly.
+MEM-FLUSHBLOCKS 1024
+# MEM-OVERWRITE was not set explicitly.
+MEM-OVERWRITE OFF
+# FLUSH-PREFIX was not set explicitly.
+FLUSH-PREFIX "/tmp"
+# FLUSH-PID was not set explicitly.
+FLUSH-PID ON
+# ENVIRONMENT was not set explicitly.
+ENVIRONMENT ON
+# STATISTICS was not set explicitly.
+STATISTICS 0
+# STF-USE-HW-STRUCTURE was not set explicitly.
+STF-USE-HW-STRUCTURE OFF
+# STF-PROCS-PER-FILE was not set explicitly.
+STF-PROCS-PER-FILE 16
+# STF-CHUNKSIZE was not set explicitly.
+STF-CHUNKSIZE 65536
+# GROUP was not set explicitly.
+# OS-COUNTER-DELAY was not set explicitly.
+OS-COUNTER-DELAY 1.000000
+# TIMER was not set explicitly.
+TIMER "gettimeofday"
+# EVENT-BITS was not set explicitly.
+EVENT-BITS 13
+# TIMER-SHIFT was not set explicitly.
+TIMER-SHIFT 0
+# TIMER-DUMP was not set explicitly.
+TIMER-DUMP OFF
+# TIMER-SKIP was not set explicitly.
+TIMER-SKIP 0
+# SYNC-MAX-DURATION was not set explicitly.
+SYNC-MAX-DURATION 60.000000
+# SYNC-MAX-MESSAGES was not set explicitly.
+SYNC-MAX-MESSAGES 100
+# SYNC-SKEW was not set explicitly.
+SYNC-SKEW 0
+# SYNCED-CLUSTER was not set explicitly.
+SYNCED-CLUSTER OFF
+# SYNCED-HOST was not set explicitly.
+SYNCED-HOST ON
+# SYNCED-RUNTIME was not set explicitly.
+SYNCED-RUNTIME OFF
+# NMCMD was not set explicitly.
+NMCMD "nm -P"
+# UNIFY-SYMBOLS was not set explicitly.
+UNIFY-SYMBOLS ON
+# UNIFY-SCLS was not set explicitly.
+UNIFY-SCLS ON
+# UNIFY-GROUPS was not set explicitly.
+UNIFY-GROUPS ON
+# UNIFY-COUNTERS was not set explicitly.
+UNIFY-COUNTERS ON
+# INFO NUMPROCS was not set explicitly.
+INFO NUMPROCS 16
+# INFO CLUSTERDEF was not set explicitly.
+INFO CLUSTERDEF "n01p-25" 0:227519 1:227520 2:227521 3:227522 4:227523 5:227524 6:227525 7:227526 8:227527 9:227528 10:227529 11:227530 12:227531 13:227532 14:227533 15:227534
+INFO PROCESS 0 "n01p-25" "10.0.0.109" 227519
+INFO PROCESS 1 "n01p-25" "10.0.0.109" 227520
+INFO PROCESS 2 "n01p-25" "10.0.0.109" 227521
+INFO PROCESS 3 "n01p-25" "10.0.0.109" 227522
+INFO PROCESS 4 "n01p-25" "10.0.0.109" 227523
+INFO PROCESS 5 "n01p-25" "10.0.0.109" 227524
+INFO PROCESS 6 "n01p-25" "10.0.0.109" 227525
+INFO PROCESS 7 "n01p-25" "10.0.0.109" 227526
+INFO PROCESS 8 "n01p-25" "10.0.0.109" 227527
+INFO PROCESS 9 "n01p-25" "10.0.0.109" 227528
+INFO PROCESS 10 "n01p-25" "10.0.0.109" 227529
+INFO PROCESS 11 "n01p-25" "10.0.0.109" 227530
+INFO PROCESS 12 "n01p-25" "10.0.0.109" 227531
+INFO PROCESS 13 "n01p-25" "10.0.0.109" 227532
+INFO PROCESS 14 "n01p-25" "10.0.0.109" 227533
+INFO PROCESS 15 "n01p-25" "10.0.0.109" 227534
+# STF-ACT-TIMELINE was not set explicitly.
+STF-ACT-TIMELINE 640
+# SYMBOL-HASHSIZE was not set explicitly.
+SYMBOL-HASHSIZE 1031
+# ACTIVITY-HASHSIZE was not set explicitly.
+ACTIVITY-HASHSIZE 13
+# CLASS-HASHSIZE was not set explicitly.
+CLASS-HASHSIZE 13
+# SCL-HASHSIZE was not set explicitly.
+SCL-HASHSIZE 509
+# FILEHANDLE-HASHSIZE was not set explicitly.
+FILEHANDLE-HASHSIZE 13
+# COUNTER-HASHSIZE was not set explicitly.
+COUNTER-HASHSIZE 13
+# GROUP-HASHSIZE was not set explicitly.
+GROUP-HASHSIZE 13
+# HASHBUFFER-SIZE was not set explicitly.
+HASHBUFFER-SIZE 1024
+# MATCH-HASHSIZE was not set explicitly.
+MATCH-HASHSIZE 251
+# FUNCTRACE-HASHSIZE was not set explicitly.
+FUNCTRACE-HASHSIZE 509
+INFO TIMING "4":4.645800e-02
+INFO TIMING "14":4.598600e-02
+INFO TIMING "6":4.632800e-02
+INFO TIMING "13":4.557900e-02
+INFO TIMING "8":4.612800e-02
+INFO TIMING "7":4.500300e-02
+INFO TIMING "9":4.534300e-02
+INFO TIMING "12":4.585800e-02
+INFO TIMING "5":4.513300e-02
+INFO TIMING "1":4.471500e-02
+INFO TIMING "2":4.491800e-02
+INFO TIMING "15":4.571700e-02
+INFO TIMING "3":4.479800e-02
+INFO TIMING "10":4.658500e-02
+INFO TIMING "11":4.544700e-02
+INFO TIMING "0":5.541200e-02
+# TIMING <process ()>:<runtime (seconds)>
