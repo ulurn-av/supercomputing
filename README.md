@@ -10,9 +10,9 @@ The course covers parallel programming, high-performance computing, workload bal
 |---|---|---|
 | [Assignment 00](./Assignment00) | Introduction to OpenMP | Completed |
 | [Assignment 01](./Assignment01) | Parallel Ray Tracing with OpenMP | Completed |
-| Assignment 02 | Hybrid MPI + OpenMP Poisson Solver | Planned |
-| Assignment 03 | CUDA Matrix Multiplication | Planned |
-| Assignment 04 | MPI + Pthreads and Dynamic Load Balancing | Planned |
+| [Assignment 02](./Assignment02) | Hybrid MPI + OpenMP Poisson Solver | Completed |
+| [Assignment 03](./Assignment03) | CUDA Matrix Multiplication | Completed |
+| [Assignment 04](./Assignment04) | MPI + Pthreads and Dynamic Load Balancing | Completed |
 
 ## Technologies
 
